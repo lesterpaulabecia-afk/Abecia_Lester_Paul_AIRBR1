@@ -112,6 +112,120 @@
       "image": "./images/project-biofoam.svg",
       "imageAlt": "Illustration of a leaf and a biodegradable foam sample",
       "technologies": [
+        "Experimental research",{
+  "personalInfo": {
+    "fullName": "Lester Paul U. Abecia",
+    "shortName": "Lester Paul",
+    "role": "IT Student",
+    "tagline": "Learning to build useful, accessible digital experiences.",
+    "profileImage": "./images/profile.webp",
+    "profileImageAlt": "Portrait photograph of Lester Paul U. Abecia wearing a white shirt and red tie against a dark studio background.",
+    "heroEyebrow": "STUDENT PORTFOLIO",
+    "heroCardTop": "Always learning",
+    "heroCardBottom": "Building one idea at a time",
+    "aboutIntro": "I am a college student at Caraga State University with an interest in technology, programming, and problem-solving.",
+    "aboutBackground": "Through coursework and academic projects, I am building my knowledge of web development, system analysis, programming fundamentals, and the process of turning ideas into organized solutions.",
+    "aboutGoals": "My goal is to keep improving through practice, learn from each project, and create digital experiences that are useful, clear, and easy to use.",
+    "facts": [
+      {
+        "label": "Current focus",
+        "value": "Web development"
+      },
+      {
+        "label": "Learning style",
+        "value": "Practice through projects"
+      },
+      {
+        "label": "Based at",
+        "value": "Caraga State University"
+      },
+      {
+        "label": "Class section",
+        "value": "AIRBR1"
+      }
+    ],
+    "contactMessage": "I'm open to learning, collaboration, and meaningful conversations. Feel free to reach out.",
+    "email": "lesterpaulabecia@gmail.com",
+    "ctaLink": "#projects",
+    "ctaLabel": "Explore my work",
+    "heroNote": "Curious mind. Continuous learner."
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "label": "GitHub profile",
+      "url": "https://github.com/lesterpaulabecia-afk"
+    },
+    {
+      "platform": "LinkedIn",
+      "label": "LinkedIn profile",
+      "url": "https://www.linkedin.com/in/lester-paul-abecia-170640454"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming foundations",
+      "number": "01",
+      "description": "Core concepts practiced through programming exercises and coursework.",
+      "items": [
+        "C programming",
+        "Problem solving",
+        "Algorithm fundamentals"
+      ]
+    },
+    {
+      "category": "Web development",
+      "number": "02",
+      "description": "The building blocks used to create structured and responsive websites.",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript and DOM"
+      ]
+    },
+    {
+      "category": "Tools & data",
+      "number": "03",
+      "description": "Tools and formats for organizing work and managing project files.",
+      "items": [
+        "JSON data",
+        "Git and GitHub",
+        "Visual Studio Code"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "BSIT",
+      "dates": "2026 - Present",
+      "description": "Undergraduate studies with coursework and projects focused on developing academic, technical, and problem-solving skills."
+    }
+  ],
+  "projects": [
+    {
+      "title": "School Equipment Borrowing System",
+      "category": "System Analysis",
+      "status": "Academic project · Analysis and design",
+      "description": "A class project focused on planning a system for recording school equipment, managing borrower information, and tracking borrowing and returns. Current work centers on problem analysis and system design.",
+      "image": "./images/project-equipment.svg",
+      "imageAlt": "Illustration of a digital equipment inventory and borrowing record",
+      "technologies": [
+        "System analysis",
+        "UML",
+        "Object-oriented design"
+      ],
+      "link": "#contact",
+      "linkLabel": "Ask about this project"
+    },
+    {
+      "title": "Biodegradable Foam Research",
+      "category": "STEM Research",
+      "status": "Research project · Concept and study",
+      "description": "A STEM research project exploring jackfruit seed and dried mango leaves as materials for a biodegradable alternative to conventional foam. The study focuses on formability, mechanical and thermal properties, and biodegradability.",
+      "image": "./images/project-biofoam.svg",
+      "imageAlt": "Illustration of a leaf and a biodegradable foam sample",
+      "technologies": [
         "Experimental research",
         "Material testing",
         "Sustainability"
@@ -136,6 +250,11 @@
     }
   ],
   "footer": {
+    "siteIdentity": "Lester Paul U. Abecia",
+    "copyright": "© 2026 Lester Paul U. Abecia. All rights reserved."
+  }
+}
+
     "siteIdentity": "Lester Paul U. Abecia",
     "copyright": "© 2026 Lester Paul U. Abecia. All rights reserved."
   }
