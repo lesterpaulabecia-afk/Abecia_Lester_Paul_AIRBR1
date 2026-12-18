@@ -127,8 +127,8 @@ Example object (replace the sample values):
 
 ## Repository and live site
 
-- **GitHub repository:** Add your public repository URL here.
-- **Live website:** Add your GitHub Pages URL here.
+- **GitHub repository:** https://github.com/lesterpaulabecia-afk/Abecia_Lester_Paul_AIRBR1
+- **Live website:** https://lesterpaulabecia-afk.github.io/Abecia_Lester_Paul_AIRBR1/#contact
 
 ## Screenshots
 
