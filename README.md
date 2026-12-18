@@ -51,12 +51,16 @@ Abecia_Lester_Paul_AIRBR1/
 │   └── script.js
 ├── images/
 │   ├── profile.svg
+│   ├── profile.webp
 │   ├── project-equipment.svg
 │   ├── project-biofoam.svg
 │   ├── project-recreation.svg
 │   └── project-generic.svg
 └── screenshots/
-    └── README.md
+    └── 5ot6zOu7.jpg
+    └── PE2re4Yg.jpg
+    └── Screenshot 2026-12-18 123040.png
+    └── Screenshot 2026-12-18 123053.png
 ```
 
 ## Before submission: personalize your data
@@ -130,9 +134,6 @@ Example object (replace the sample values):
 - **GitHub repository:** https://github.com/lesterpaulabecia-afk/Abecia_Lester_Paul_AIRBR1
 - **Live website:** https://lesterpaulabecia-afk.github.io/Abecia_Lester_Paul_AIRBR1/#contact
 
-## Screenshots
-
-Capture at least two screenshots **from the deployed GitHub Pages website**: one desktop view and one mobile view. Save them in the `screenshots/` folder and use clear filenames such as `desktop-view.png` and `mobile-view.png`.
 
 ## Final testing checklist
 
