@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student portfolio showcasing skills, education, and academic projects.">
+  <meta name="theme-color" content="#101c2d">
+  <title>Personal Portfolio</title>
+  <link rel="icon" href="./images/profile.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark" aria-hidden="true">P.</span>
+        <span class="brand-name" id="brand-name"></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link is-active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+        <span class="theme-symbol" aria-hidden="true">☼</span>
+        <span class="theme-label">Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="status-panel" id="loading-state" role="status" aria-live="polite">
+      <span class="loading-spinner" aria-hidden="true"></span>
+      <span>Loading portfolio information...</span>
+    </div>
+
+    <section class="status-panel error-panel" id="error-state" role="alert" hidden>
+      <span class="status-icon" aria-hidden="true">!</span>
+      <div>
+        <strong>Portfolio data could not be loaded.</strong>
+        <p id="error-message">Check that data/portfolio.json exists and that the site is being opened through a local server or GitHub Pages.</p>
+        <button class="text-button" id="retry-button" type="button">Try again</button>
+      </div>
+    </section>
+
+    <div id="portfolio-content" hidden>
+      <section class="hero section-shell" id="home" aria-labelledby="hero-name">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="hero-eyebrow">STUDENT PORTFOLIO</span></p>
+          <h1 id="hero-name"></h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions">
+            <a class="button button-primary" id="hero-cta" href="#projects"></a>
+            <a class="button button-quiet" href="#about">A little about me <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note"><span class="note-line"></span> <span id="hero-note"></span></p>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="profile-frame">
+            <img id="profile-image" alt="">
+          </div>
+          <div class="floating-card floating-card-top"><span class="floating-dot"></span><span id="hero-card-top"></span></div>
+          <div class="floating-card floating-card-bottom"><span class="mini-code" aria-hidden="true">{ }</span><span id="hero-card-bottom"></span></div>
+          <span class="visual-spark spark-one" aria-hidden="true">✳</span>
+          <span class="visual-spark spark-two" aria-hidden="true">+</span>
+        </div>
+        <a class="scroll-cue" href="#about"><span class="scroll-line"></span> Scroll to explore</a>
+      </section>
+
+      <section class="content-section section-shell" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">01 / INTRODUCTION</p>
+          <h2 id="about-title">A little <span class="accent-text">about me</span></h2>
+        </div>
+        <div class="about-layout">
+          <p class="about-lead" id="about-intro"></p>
+          <div class="about-details">
+            <p id="about-background"></p>
+            <p id="about-goals"></p>
+            <div class="about-facts" id="about-facts"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-shell skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="section-kicker">02 / WHAT I'M LEARNING</p>
+            <h2 id="skills-title">Skills & <span class="accent-text">toolkit</span></h2>
+          </div>
+          <p class="section-aside">A growing set of skills shaped by coursework, practice, and projects.</p>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </section>
+
+      <section class="content-section section-shell projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="section-kicker">03 / SELECTED WORK</p>
+            <h2 id="projects-title">Projects & <span class="accent-text">experiments</span></h2>
+          </div>
+          <p class="section-aside">Academic work, ideas, and prototypes that show what I'm exploring.</p>
+        </div>
+        <div class="project-controls">
+          <div class="filter-list" id="project-filters" role="group" aria-label="Filter projects"></div>
+          <label class="search-box">
+            <span class="sr-only">Search projects</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="project-search" type="search" placeholder="Search projects..." autocomplete="off">
+          </label>
+        </div>
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+        <p class="empty-state" id="projects-empty" hidden>No projects match your search. Try another keyword or category.</p>
+      </section>
+
+      <section class="content-section section-shell education-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="section-kicker">04 / LEARNING JOURNEY</p>
+          <h2 id="education-title">Education & <span class="accent-text">growth</span></h2>
+        </div>
+        <div class="education-list" id="education-list"></div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-shell contact-inner">
+          <div>
+            <p class="section-kicker">05 / GET IN TOUCH</p>
+            <h2 id="contact-title">Have an idea?<br><span class="accent-text">Let's connect.</span></h2>
+            <p class="contact-copy" id="contact-message">I'm open to learning, collaboration, and meaningful conversations.</p>
+          </div>
+          <div class="contact-card">
+            <p class="contact-label">SEND AN EMAIL</p>
+            <a class="email-link" id="contact-email" href="mailto:"></a>
+            <div class="social-links" id="social-links" aria-label="Social and profile links"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-inner section-shell">
+      <a class="footer-brand" href="#home" id="footer-brand"></a>
+      <p id="footer-copyright"></p>
+      <a class="back-to-top" id="back-to-top" href="#top" aria-label="Back to top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
